@@ -1,0 +1,13 @@
+.venv/
+.metawear/
+fwdcodigos/
+wiki-codigo-imu/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
